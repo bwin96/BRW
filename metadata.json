@@ -1,0 +1,15 @@
+{
+  "name": "Burma Revolution Win",
+  "symbol": "BRW",
+  "description": "Burma Revolution Win Token",
+  "image": "https://raw.githubusercontent.com/bwin96/BRW/main/logo.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/bwin96/BRW/main/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
